@@ -1,1 +1,6 @@
-Welcome to the blazer wiki!
+[Blazer Pria Gaya Murah Berkualitas](http://blazerkiffabagus.blogspot.com/2018/07/blazer-pria-gaya-murah-berkualitas.html) 
+[Jas Almamater Kece Dengan Harga Murah Bersahabat](http://blazerkiffabagus.blogspot.com/2018/07/jas-almamater-kece-dengan-harga-murah.html) 
+[Tampil Gaya Dengan Blazer Gaya Jepang Di Kiffa Fesyen](http://blazerkiffabagus.blogspot.com/2018/07/tampil-gaya-dengan-blazer-genji.html)
+[Jas Formal Pria Slim Fit Murah Kiffa Fesyen](http://blazerkiffabagus.blogspot.com/2018/07/jas-formal-pria-slim-fit-murah-kiffa.html)
+[Blazer dan Jas Formal Anak Kiddos Kece Parah!!](http://blazerkiffabagus.blogspot.com/2018/07/blazer-dan-jas-formal-anak-kiddos-kece.html)
+[Jual Jas Dan Blazer Anak Muda Kekinian Keren](http://blazerkiffabagus.blogspot.com/2018/07/jual-jas-dan-blazer-anak-muda-kekinian.html)
